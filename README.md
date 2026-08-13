@@ -1,10 +1,5 @@
-# Brasen Grizelda A — Personal Engineering Portfolio
+# Personal Portfolio
 
-✨ **Pastel Blue + Butter Yellow "Coder Girlie but Engineer Core" Aesthetic Portfolio**
-
-A polished, production-grade personal engineering portfolio website for **Brasen Grizelda A**, final-year B.Tech student in Artificial Intelligence & Data Analytics.
-
-Positioned for:
 - **Software Engineering / SDE**
 - **AI / ML Engineering**
 - **Data / Analytics**
@@ -51,11 +46,7 @@ npm install
 
 # Start development server
 npm run dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) in your browser.
-
----
 
 ## 📄 License & Contact
 
